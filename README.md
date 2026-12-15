@@ -36,4 +36,3 @@ Run `npm test` to exercise signup, verification, recovery, persistence and share
 - [Local setup, database and inbox](docs/LOCAL.md)
 - [Bundled dependencies and licenses](docs/DEPENDENCIES.md)
 
-Built with AI-assisted development.
