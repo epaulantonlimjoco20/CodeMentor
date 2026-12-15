@@ -1,0 +1,12 @@
+* text=auto
+*.bat text eol=crlf
+*.wasm binary
+*.zip binary
+*.gif binary
+*.png binary
+runtime/** linguist-vendored
+ui/codemirror.* linguist-vendored
+ui/clike.js linguist-vendored
+ui/python.js linguist-vendored
+ui/javascript.js linguist-vendored
+ui/icons.js linguist-vendored

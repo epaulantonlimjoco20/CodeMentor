@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>CodeMentor • Studio</title>
+<link rel=stylesheet href=codemirror.css><link rel=stylesheet href=style.css>
+<script src=codemirror.js></script><script src=python.js></script><script src=javascript.js></script><script src=clike.js></script><script src=icons.js></script>
+<div id=login>Loading CodeMentor…</div><aside hidden><h2><span class=brand aria-hidden=true></span> CodeMentor</h2><nav></nav><footer></footer></aside>
+<main hidden><header><button onclick="document.body.classList.toggle('fold')"><i data-lucide=panel-left></i></button><strong id=title></strong><button id=focus title="Toggle notes panel" onclick="document.body.classList.toggle('focus');ed.refresh()"><i data-lucide=panel-right></i></button><span class=space></span><span id=xp></span><button onclick="accountMenu()" aria-label="Account menu" aria-expanded=false id=avatar></button><div id=account hidden></div></header>
+<section id=page></section>
+<section id=studio>
+<div class=tools><select id=lang><option>Python</option><option>JavaScript</option><option>C++</option><option>Java</option></select><select id=example></select><span class=space></span><button onclick="downloadCode()" title="Export source"><i data-lucide=download></i></button><button onclick="run(true) " id=visual><i data-lucide=workflow></i>Visualize</button><button class=primary id=run onclick="run(false)"><i data-lucide=play></i>Run <kbd>Ctrl ↵</kbd></button></div>
+<div id=task hidden></div>
+<div class=grid><div class=left><article class=editor><div class=bar><span class=tab id=file></span><span class=space></span><small>Saved locally</small><button onclick="reset()" title="Reset starter"><i data-lucide=rotate-ccw></i></button></div><textarea id=code></textarea><div class=status><span id=cursor></span><span>Spaces 4　 UTF-8</span></div></article>
+<article class=console><div class=bar><i data-lucide=terminal></i>Console<span class=space></span><small id=state>Ready</small><button onclick="$('out').textContent=''" title="Clear"><i data-lucide=trash-2></i></button></div><pre id=out></pre></article></div>
+<article class=right><div class=bar><button id=tutor onclick="panel(false)"><i data-lucide=book-open></i>Notes</button><button id=trace onclick="panel(true)"><i data-lucide=workflow></i>Visualizer</button></div>
+<div id=chat><div id=messages></div><div class=input><select id=mode><option>Tutor</option><option>Socratic</option><option>Debugger</option><option>Professor</option><option>Taglish</option><option>Challenge</option><option>Interviewer</option></select><textarea id=question placeholder="Ask about this example…"></textarea><button class=primary onclick="ask()"><i data-lucide=send-horizontal></i></button></div></div>
+<div id=steps hidden></div></article></div></section></main><script src=app.js></script><script src=views.js></script><script src=cloud.js></script>
